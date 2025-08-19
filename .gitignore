@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific - Solo subir archivos esenciales
+backup_sheets_system/
+example.py
+test_system.py
+analyze_dataset.py
+explorar_skills.py
+PROJECT_STATUS.md
+CONTEXTO_PROYECTO.md
+CAMBIOS_REALIZADOS.md
+INTEGRACION_JAVA.md
+COMANDOS_RAPIDOS.md
+README_master_resumes.md
+
+# Archivos JSON de salida
+*.json
+!master_resumes.jsonl
+
+# Logs
+*.log

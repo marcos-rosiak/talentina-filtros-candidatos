@@ -1,0 +1,17 @@
+# Talentina MVP - Requisitos
+# Entorno Python limpio para el sistema de filtrado de candidatos
+
+# Todo el procesamiento se realiza localmente con bibliotecas estándar de Python
+
+# Python básico (incluido en Python 3.8+)
+# - json (integrado)
+# - re (integrado)
+# - datetime (integrado)
+# - os (integrado)
+# - sys (integrado)
+# - writing (integrado desde la versión 3.5)
+# - dataclasses (integrado desde la versión 3.7)
+
+# Opcional: Para una experiencia de desarrollo mejorada
+pytest>=7.0.0 # Para pruebas avanzadas (opcional)
+black>=22.0.0 # Formato de código (opcional)
